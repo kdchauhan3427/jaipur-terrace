@@ -1,0 +1,395 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table Management — Jaipur Terrace</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="17feeac7203b9179===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#b84a24',
+        'on-primary': '#ffffff',
+        'primary-container': '#f7ebe0',
+        'on-primary-container': '#7d2e12',
+        'secondary': '#8f6524',
+        'on-secondary': '#ffffff',
+        'tertiary': '#1d6356',
+        'on-tertiary': '#ffffff',
+        'tertiary-container': '#e1efe9',
+        'on-tertiary-container': '#13473d',
+        'error': '#b82929',
+        'on-error': '#ffffff',
+        'error-container': '#fbe8e6',
+        'on-error-container': '#7a1919',
+        'surface': '#f9f3eb',
+        'surface-container-low': '#f3e9dc',
+        'surface-container': '#ede0d0',
+        'surface-container-high': '#e4d4c0',
+        'on-surface': '#261b15',
+        'on-surface-variant': '#57483f',
+        'outline': '#9e8a78',
+        'outline-variant': '#dfd0be',
+        'dark-surface': '#181310',
+        'dark-surface-container-low': '#221b17',
+        'dark-surface-container': '#2c231e',
+        'dark-surface-container-high': '#372c26',
+        'dark-on-surface': '#f5ece3',
+        'dark-on-surface-variant': '#cbbcb0',
+        'dark-outline': '#7e6d61',
+        'dark-outline-variant': '#3d312a',
+        'dark-primary-container': '#4a2214',
+        'dark-on-primary-container': '#f9ccb8',
+        'dark-tertiary-container': '#163831',
+        'dark-on-tertiary-container': '#a8dcd0',
+        'dark-error-container': '#4a1818',
+        'dark-on-error-container': '#f8b8b8',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '700' }],
+        'mono-lg': ['22px', { lineHeight: '28px', letterSpacing: '2px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.65, 0, 0.35, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface font-body antialiased min-h-screen">
+
+  <div class="min-h-screen flex bg-surface dark:bg-dark-surface">
+    <div id="sidebar-backdrop" onclick="toggleMobileSidebar(false)" hidden class="fixed inset-0 z-40 bg-on-surface/40 lg:hidden"></div>
+
+    <!-- Collapsible Operations Sidebar -->
+    <aside id="ops-sidebar" data-collapsed="false" class="fixed inset-y-0 left-0 z-50 lg:static lg:z-auto w-[260px] min-h-screen shrink-0 bg-surface-container-low dark:bg-dark-surface-container-low border-r border-outline-variant dark:border-dark-outline-variant hidden lg:flex flex-col justify-between transition-[width] duration-surface-enter">
+      <div class="flex flex-col gap-gutter-md p-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm pb-gutter-md border-b border-outline-variant dark:border-dark-outline-variant">
+          <a href="../restaurant-website/JaipurTerraceWebsite.html" class="flex items-center gap-gutter-sm text-on-surface dark:text-dark-on-surface no-underline min-w-0">
+            <span class="w-10 h-10 shrink-0 rounded-full bg-primary text-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_cafe</span>
+            </span>
+            <div class="sidebar-label flex flex-col min-w-0">
+              <span data-design-text-token="title-md" class="font-title text-title-md font-semibold text-on-surface dark:text-dark-on-surface leading-tight">Jaipur Terrace</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant dark:text-dark-on-surface-variant">Demo Admin</span>
+            </div>
+          </a>
+          <button type="button" id="sidebar-toggle-btn" onclick="toggleSidebar()" aria-label="Collapse sidebar" class="w-9 h-9 shrink-0 rounded-full bg-surface dark:bg-dark-surface border border-outline-variant dark:border-dark-outline-variant text-on-surface-variant dark:text-dark-on-surface-variant hover:text-on-surface dark:hover:text-dark-on-surface inline-flex items-center justify-center cursor-pointer transition-colors duration-state-change">
+            <span id="sidebar-toggle-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">menu_open</span>
+          </button>
+        </div>
+
+        <nav aria-label="Operations modules" class="flex flex-col gap-gutter-xs">
+          <a href="../staff-schedule-shifts/StaffScheduleShifts.html" title="Staff Schedule" data-design-text-token="label-lg" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-md text-on-surface-variant dark:text-dark-on-surface-variant text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container flex items-center gap-gutter-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">calendar_month</span>
+            <span class="sidebar-label">Staff Schedule</span>
+          </a>
+          <a href="../inventory-stock-tracker/InventoryStockTracker.html" title="Inventory" data-design-text-token="label-lg" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-md text-on-surface-variant dark:text-dark-on-surface-variant text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container flex items-center gap-gutter-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">inventory_2</span>
+            <span class="sidebar-label">Inventory</span>
+          </a>
+          <a href="../menu-management/MenuManagement.html" title="Menu Management" data-design-text-token="label-lg" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-md text-on-surface-variant dark:text-dark-on-surface-variant text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container flex items-center gap-gutter-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">restaurant_menu</span>
+            <span class="sidebar-label">Menu Management</span>
+          </a>
+          <a href="../table-management/TableManagement.html" aria-current="page" title="Table Management" data-design-text-token="label-lg" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-md bg-primary-container dark:bg-dark-primary-container text-on-primary-container dark:text-dark-on-primary-container text-label-lg font-semibold flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">table_restaurant</span>
+            <span class="sidebar-label">Table Management</span>
+          </a>
+          <a href="../testimonial-modules/TestimonialModules.html" title="Testimonials" data-design-text-token="label-lg" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-md text-on-surface-variant dark:text-dark-on-surface-variant text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container flex items-center gap-gutter-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">format_quote</span>
+            <span class="sidebar-label">Testimonials</span>
+          </a>
+          <a href="../google-review-management/GoogleReviewManagement.html" title="Google Reviews" data-design-text-token="label-lg" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-md text-on-surface-variant dark:text-dark-on-surface-variant text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container flex items-center gap-gutter-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">reviews</span>
+            <span class="sidebar-label">Google Reviews</span>
+          </a>
+          <a href="../website-settings/WebsiteSettings.html" title="Website Settings" data-design-text-token="label-lg" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-md text-on-surface-variant dark:text-dark-on-surface-variant text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container flex items-center gap-gutter-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">tune</span>
+            <span class="sidebar-label">Website Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs p-gutter-md border-t border-outline-variant dark:border-dark-outline-variant">
+        <a href="../restaurant-website/JaipurTerraceWebsite.html" title="Demo App Website" data-design-text-token="label-lg" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-md text-on-surface-variant dark:text-dark-on-surface-variant text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container flex items-center gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">storefront</span>
+          <span class="sidebar-label">Demo App Site</span>
+        </a>
+        <a href="../staff-admin-login-2fa/StaffAdminLogin2FA.html" title="2FA Login" data-design-text-token="label-lg" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-md text-on-surface-variant dark:text-dark-on-surface-variant text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container flex items-center gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">verified_user</span>
+          <span class="sidebar-label">2FA Login</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="flex-1 min-w-0 flex flex-col justify-between min-h-screen">
+      <header class="sticky top-0 z-30 bg-surface dark:bg-dark-surface border-b border-outline-variant dark:border-dark-outline-variant">
+        <div class="max-w-[1080px] mx-auto px-gutter-md lg:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" onclick="toggleMobileSidebar(true)" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-full bg-surface-container-low dark:bg-dark-surface-container-low border border-outline-variant dark:border-dark-outline-variant text-on-surface dark:text-dark-on-surface inline-flex items-center justify-center cursor-pointer">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+            </button>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant dark:text-dark-on-surface-variant">C-Scheme Outlet · Operations Demo</span>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <div role="group" aria-label="Theme mode" class="inline-flex items-center p-gutter-xs rounded-full bg-surface-container-low dark:bg-dark-surface-container-low border border-outline-variant dark:border-dark-outline-variant">
+              <button type="button" onclick="setTheme(&#39;light&#39;)" data-theme-btn="light" class="theme-btn min-h-[32px] px-gutter-sm rounded-full text-label-sm font-label uppercase inline-flex items-center gap-gutter-xs cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">light_mode</span>
+                <span class="hidden sm:inline">Light</span>
+              </button>
+              <button type="button" onclick="setTheme(&#39;dark&#39;)" data-theme-btn="dark" class="theme-btn min-h-[32px] px-gutter-sm rounded-full text-label-sm font-label uppercase inline-flex items-center gap-gutter-xs cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">dark_mode</span>
+                <span class="hidden sm:inline">Dark</span>
+              </button>
+              <button type="button" onclick="setTheme(&#39;auto&#39;)" data-theme-btn="auto" class="theme-btn min-h-[32px] px-gutter-sm rounded-full text-label-sm font-label uppercase inline-flex items-center gap-gutter-xs cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">brightness_auto</span>
+                <span class="hidden sm:inline">Auto</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="max-w-[1080px] w-full mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+        <section class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-primary-container dark:text-dark-on-primary-container">Floor Plan &amp; Reservations</span>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface dark:text-dark-on-surface">
+                Table <em class="italic text-primary">Management</em>
+              </h1>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant dark:text-dark-on-surface-variant max-w-prose">
+                Monitor courtyard, rooftop, and indoor AC seating capacity and seat walk-in or WhatsApp-reserved parties in one tap.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter tables by zone">
+              <button type="button" onclick="filterTables(&#39;all&#39;, this)" aria-pressed="true" class="table-filter-btn min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary border border-primary font-body text-label-lg font-semibold cursor-pointer transition-colors duration-state-change">All Zones (6)</button>
+              <button type="button" onclick="filterTables(&#39;courtyard&#39;, this)" aria-pressed="false" class="table-filter-btn min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-surface-container-low dark:bg-dark-surface-container-low text-on-surface dark:text-dark-on-surface border border-outline-variant dark:border-dark-outline-variant font-body text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container cursor-pointer transition-colors duration-state-change">Courtyard</button>
+              <button type="button" onclick="filterTables(&#39;rooftop&#39;, this)" aria-pressed="false" class="table-filter-btn min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-surface-container-low dark:bg-dark-surface-container-low text-on-surface dark:text-dark-on-surface border border-outline-variant dark:border-dark-outline-variant font-body text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container cursor-pointer transition-colors duration-state-change">Rooftop</button>
+              <button type="button" onclick="filterTables(&#39;indoor&#39;, this)" aria-pressed="false" class="table-filter-btn min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-surface-container-low dark:bg-dark-surface-container-low text-on-surface dark:text-dark-on-surface border border-outline-variant dark:border-dark-outline-variant font-body text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container cursor-pointer transition-colors duration-state-change">Indoor AC</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <article class="bg-surface-container-low dark:bg-dark-surface-container-low border border-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant dark:text-dark-on-surface-variant">Available Now</span>
+              <span id="kpi-tables-open" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-tertiary-container dark:text-dark-on-tertiary-container tabular-nums">3 Tables</span>
+            </article>
+            <article class="bg-surface-container-low dark:bg-dark-surface-container-low border border-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant dark:text-dark-on-surface-variant">Occupied</span>
+              <span id="kpi-tables-busy" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface dark:text-dark-on-surface tabular-nums">2 Tables</span>
+            </article>
+            <article class="bg-surface-container-low dark:bg-dark-surface-container-low border border-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant dark:text-dark-on-surface-variant">WhatsApp Reserved</span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary-container dark:text-dark-on-primary-container tabular-nums">1 Upcoming</span>
+            </article>
+          </div>
+        </section>
+
+        <section aria-label="Floor tables">
+          <div id="table-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg"></div>
+        </section>
+      </main>
+
+      <footer class="border-t border-outline-variant dark:border-dark-outline-variant bg-surface-container-low dark:bg-dark-surface-container-low">
+        <div class="max-w-[1080px] mx-auto px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant dark:text-dark-on-surface-variant">Jaipur Terrace Operations · C-Scheme Outlet</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant dark:text-dark-on-surface-variant">C-SCHEME-POS-02</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    const TABLES = [
+      { id: 1, code: 'T-01', zone: 'courtyard', seats: 4, status: 'occupied', guest: 'Ananya Mehta · ₹1,180' },
+      { id: 2, code: 'T-02', zone: 'courtyard', seats: 2, status: 'available', guest: 'Ready for walk-in' },
+      { id: 3, code: 'R-01', zone: 'rooftop', seats: 6, status: 'reserved', guest: 'Karan Singhania · 7:30 pm' },
+      { id: 4, code: 'R-02', zone: 'rooftop', seats: 4, status: 'available', guest: 'Sunset corner desk' },
+      { id: 5, code: 'I-01', zone: 'indoor', seats: 4, status: 'occupied', guest: 'Siddharth Rao · ₹840' },
+      { id: 6, code: 'I-02', zone: 'indoor', seats: 2, status: 'available', guest: 'Wi-Fi work booth' }
+    ];
+
+    let activeZone = 'all';
+
+    function renderTables(zone = activeZone) {
+      activeZone = zone;
+      const openCount = TABLES.filter(t => t.status === 'available').length;
+      const busyCount = TABLES.filter(t => t.status === 'occupied').length;
+      document.getElementById('kpi-tables-open').textContent = `${openCount} ${openCount === 1 ? 'Table' : 'Tables'}`;
+      document.getElementById('kpi-tables-busy').textContent = `${busyCount} ${busyCount === 1 ? 'Table' : 'Tables'}`;
+
+      const grid = document.getElementById('table-grid');
+      const items = zone === 'all' ? TABLES : TABLES.filter(t => t.zone === zone);
+
+      grid.innerHTML = items.map(t => {
+        let badgeCls = 'bg-tertiary-container dark:bg-dark-tertiary-container text-on-tertiary-container dark:text-dark-on-tertiary-container';
+        let label = 'Available';
+        let btnLabel = 'Seat Party';
+        if (t.status === 'occupied') {
+          badgeCls = 'bg-error-container dark:bg-dark-error-container text-on-error-container dark:text-dark-on-error-container';
+          label = 'Occupied';
+          btnLabel = 'Clear Table';
+        } else if (t.status === 'reserved') {
+          badgeCls = 'bg-primary-container dark:bg-dark-primary-container text-on-primary-container dark:text-dark-on-primary-container';
+          label = 'Reserved';
+          btnLabel = 'Check In';
+        }
+        return `
+          <article class="bg-surface-container-low dark:bg-dark-surface-container-low border border-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface dark:text-dark-on-surface">${t.code} · ${t.seats} Seats</h2>
+                <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant dark:text-dark-on-surface-variant capitalize">${t.zone} · ${t.guest}</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-full ${badgeCls} shrink-0">${label}</span>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant dark:text-dark-on-surface-variant uppercase">${t.zone}</span>
+              <button type="button" onclick="cycleTable(${t.id})" class="px-gutter-md py-gutter-xs min-h-[40px] rounded-full bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface border border-outline-variant dark:border-dark-outline-variant hover:bg-surface-container dark:hover:bg-dark-surface-container font-body font-semibold cursor-pointer transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-lg" class="text-label-lg font-semibold">${btnLabel}</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function cycleTable(id) {
+      const t = TABLES.find(x => x.id === id);
+      if (!t) return;
+      if (t.status === 'available') { t.status = 'occupied'; t.guest = 'Walk-in Party · Active'; }
+      else if (t.status === 'reserved') { t.status = 'occupied'; t.guest = 'Checked In · Active'; }
+      else { t.status = 'available'; t.guest = 'Ready for walk-in'; }
+      renderTables();
+    }
+
+    function filterTables(zone, btn) {
+      document.querySelectorAll('.table-filter-btn').forEach(b => {
+        const isActive = b === btn;
+        b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        b.className = isActive
+          ? 'table-filter-btn min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary border border-primary font-body text-label-lg font-semibold cursor-pointer transition-colors duration-state-change'
+          : 'table-filter-btn min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-surface-container-low dark:bg-dark-surface-container-low text-on-surface dark:text-dark-on-surface border border-outline-variant dark:border-dark-outline-variant font-body text-label-lg font-semibold hover:bg-surface-container dark:hover:bg-dark-surface-container cursor-pointer transition-colors duration-state-change';
+      });
+      renderTables(zone);
+    }
+
+    function applySidebarState(collapsed) {
+      const aside = document.getElementById('ops-sidebar');
+      const icon = document.getElementById('sidebar-toggle-icon');
+      aside.setAttribute('data-collapsed', collapsed ? 'true' : 'false');
+      if (collapsed) {
+        aside.classList.remove('w-[260px]'); aside.classList.add('w-[76px]');
+        aside.querySelectorAll('.sidebar-label').forEach(el => el.classList.add('hidden'));
+        icon.textContent = 'dock_to_right';
+      } else {
+        aside.classList.remove('w-[76px]'); aside.classList.add('w-[260px]');
+        aside.querySelectorAll('.sidebar-label').forEach(el => el.classList.remove('hidden'));
+        icon.textContent = 'menu_open';
+      }
+    }
+    function toggleSidebar() {
+      const aside = document.getElementById('ops-sidebar');
+      const next = aside.getAttribute('data-collapsed') !== 'true';
+      applySidebarState(next);
+      try { localStorage.setItem('jaipur_sidebar_collapsed', next ? 'true' : 'false'); } catch (e) {}
+    }
+    function toggleMobileSidebar(open) {
+      const aside = document.getElementById('ops-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      if (open) { aside.classList.remove('hidden'); aside.classList.add('flex'); backdrop.hidden = false; }
+      else { aside.classList.add('hidden'); aside.classList.remove('flex'); backdrop.hidden = true; }
+    }
+    function applyTheme(mode) {
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.classList.toggle('dark', mode === 'dark' || (mode === 'auto' && prefersDark));
+      document.querySelectorAll('.theme-btn').forEach(btn => {
+        const active = btn.getAttribute('data-theme-btn') === mode;
+        btn.className = active
+          ? 'theme-btn min-h-[32px] px-gutter-sm rounded-full text-label-sm font-label uppercase inline-flex items-center gap-gutter-xs cursor-pointer transition-colors duration-state-change bg-primary text-on-primary'
+          : 'theme-btn min-h-[32px] px-gutter-sm rounded-full text-label-sm font-label uppercase inline-flex items-center gap-gutter-xs cursor-pointer transition-colors duration-state-change text-on-surface-variant dark:text-dark-on-surface-variant hover:text-on-surface dark:hover:text-dark-on-surface';
+      });
+    }
+    function setTheme(mode) { try { localStorage.setItem('jaipur_theme', mode); } catch (e) {} applyTheme(mode); }
+    (function initShell() {
+      let savedTheme = 'light'; let savedCollapsed = false;
+      try { savedTheme = localStorage.getItem('jaipur_theme') || 'light'; savedCollapsed = localStorage.getItem('jaipur_sidebar_collapsed') === 'true'; } catch (e) {}
+      applyTheme(savedTheme); applySidebarState(savedCollapsed);
+      if (window.matchMedia) {
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+          let current = 'light'; try { current = localStorage.getItem('jaipur_theme') || 'light'; } catch (e) {}
+          if (current === 'auto') applyTheme('auto');
+        });
+      }
+      renderTables('all');
+    })();
+  </script>
+
+
+</body></html>

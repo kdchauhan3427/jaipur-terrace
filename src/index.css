@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #b84a24;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #f7ebe0;
+  --color-on-primary-container: #7d2e12;
+  --color-secondary: #8f6524;
+  --color-on-secondary: #ffffff;
+  --color-tertiary: #1d6356;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #e1efe9;
+  --color-on-tertiary-container: #13473d;
+  --color-error: #b82929;
+  --color-on-error: #ffffff;
+  --color-error-container: #fbe8e6;
+  --color-on-error-container: #7a1919;
+
+  --color-surface: #f9f3eb;
+  --color-surface-container-low: #f3e9dc;
+  --color-surface-container: #ede0d0;
+  --color-surface-container-high: #e4d4c0;
+  --color-on-surface: #261b15;
+  --color-on-surface-variant: #57483f;
+  --color-outline: #9e8a78;
+  --color-outline-variant: #dfd0be;
+
+  --color-dark-surface: #181310;
+  --color-dark-surface-container-low: #221b17;
+  --color-dark-surface-container: #2c231e;
+  --color-dark-surface-container-high: #372c26;
+  --color-dark-on-surface: #f5ece3;
+  --color-dark-on-surface-variant: #cbbcb0;
+  --color-dark-outline: #7e6d61;
+  --color-dark-outline-variant: #3d312a;
+  --color-dark-primary-container: #4a2214;
+  --color-dark-on-primary-container: #f9ccb8;
+  --color-dark-tertiary-container: #163831;
+  --color-dark-on-tertiary-container: #a8dcd0;
+  --color-dark-error-container: #4a1818;
+  --color-dark-on-error-container: #f8b8b8;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 56px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 60px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-headline-lg: 38px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.2px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-headline-md: 26px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 17px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 1.2px;
+  --text-label-sm--font-weight: 700;
+
+  --text-mono-lg: 22px;
+  --text-mono-lg--line-height: 28px;
+  --text-mono-lg--letter-spacing: 2px;
+  --text-mono-lg--font-weight: 600;
+
+  --text-mono-sm: 13px;
+  --text-mono-sm--line-height: 18px;
+  --text-mono-sm--letter-spacing: 0px;
+  --text-mono-sm--font-weight: 500;
+
+  --ease-state-change: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-surface-enter: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Crisp form focus rings matching the Jaipur Terrace palette */
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #b84a24;
+  outline-offset: 2px;
+}

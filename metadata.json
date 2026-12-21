@@ -1,0 +1,6 @@
+{
+  "name": "Jaipur Terrace",
+  "description": "Interactive C-Scheme courtyard cafe storefront synced with a full operations portal, staff 2FA login, table management, inventory, menu catalog, testimonials, Google reviews, and website settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
